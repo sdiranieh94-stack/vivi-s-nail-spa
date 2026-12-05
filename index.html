@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
 <title>Vivi’s Nail Spa</title>
 <meta name="description" content="Experience the finest in nail care at Vivi&#39;s Nail Spa. We offer a relaxing atmosphere and expert services to make your nails look and feel their best. From">
 <meta property="og:title" content="Vivi’s Nail Spa">
@@ -9,178 +10,252 @@
 <meta property="og:image" content="https://images.pexels.com/photos/13068371/pexels-photo-13068371.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Vivi’s Nail Spa","address":"2025 River Road","telephone":"1-951-278-088","email":"info@vivisnailspa.com","image":"https://images.pexels.com/photos/13068371/pexels-photo-13068371.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{--primary:#e6c8e6;}
-  *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:'Inter',system-ui,sans-serif;color:#1e293b;line-height:1.6;}
-  .container{max-width:1100px;margin:0 auto;padding:0 24px;}
-  header{position:sticky;top:0;background:rgba(255,255,255,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #eef1f5;z-index:20;transition:box-shadow .3s ease;}
-  header.scrolled{box-shadow:0 4px 20px rgba(15,23,42,.08);}
-  .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;}
-  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;}
-  .cta{transition:transform .25s ease, box-shadow .25s ease;}
-  .cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.15);}
-  .nav a.cta{background:var(--primary);color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px;}
-  .hero{padding:100px 0 80px;text-align:center;}
-  .hero.has-photo{padding:80px 0;min-height:640px;display:flex;align-items:center;}
-  .hero.has-photo h1, .hero.has-photo p{color:#fff;}
-  .hero.has-photo p{color:rgba(255,255,255,.92);}
-  .hero h1{font-size:48px;font-weight:800;letter-spacing:-1px;max-width:760px;margin:0 auto 20px;line-height:1.1;}
-  .hero p{font-size:19px;color:#475569;max-width:600px;margin:0 auto 32px;}
-  .hero .cta{display:inline-block;background:var(--primary);color:#fff;padding:15px 32px;border-radius:9px;text-decoration:none;font-weight:700;font-size:16px;}
-  section{padding:76px 0;position:relative;}
-  h2{font-size:32px;font-weight:800;margin-bottom:14px;text-align:center;letter-spacing:-.5px;}
-  .sub{text-align:center;color:#64748b;max-width:560px;margin:0 auto 40px;}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;}
-  .card{background:#f8fafc;border-radius:16px;padding:30px;border:1px solid #eef1f5;transition:transform .3s ease,box-shadow .3s ease;}
-  .card:hover{transform:translateY(-6px);box-shadow:0 16px 32px rgba(15,23,42,.08);}
-  .card h3{font-size:19px;margin-bottom:8px;}
-  .card p{color:#64748b;font-size:15px;}
-  .price{display:inline-block;margin-top:12px;font-weight:700;color:var(--primary);}
-  .testi{background:#f8fafc;border-radius:16px;padding:26px;border:1px solid #eef1f5;}
-  .testi p{font-style:italic;margin-bottom:12px;}
-  .testi span{font-weight:600;font-size:14px;color:#64748b;}
-  .about-wrap{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;}
-  .about-wrap .imgbox{background:linear-gradient(135deg,var(--primary),#0ea5e9);border-radius:20px;height:320px;background-size:cover;background-position:center;}
-  footer{background:#0f172a;color:#cbd5e1;padding:48px 0;text-align:center;}
-  footer .contact{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin:20px 0;font-size:15px;}
-  footer a{color:#cbd5e1;}
-  
-  html{scroll-behavior:smooth;}
-  .open-now-badge{position:fixed;bottom:20px;left:20px;z-index:60;padding:8px 14px;border-radius:100px;font-size:12px;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.15);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);}
-  .open-now-badge.is-open{background:rgba(22,163,74,.92);color:#fff;}
-  .open-now-badge.is-closed{background:rgba(107,114,128,.9);color:#fff;}
-  @media(max-width:760px){.open-now-badge{bottom:86px;}}
-  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1);}
-  .reveal.visible{opacity:1;transform:translateY(0);}
-  .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;}
-  .gallery-item{border-radius:16px;overflow:hidden;aspect-ratio:4/3;}
-  .gallery-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease;}
-  .gallery-item:hover img{transform:scale(1.08);}
-  .hero{position:relative;overflow:hidden;}
-  .hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;animation:kenburns 22s ease-in-out infinite alternate;}
-  .hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(10,10,15,.35), rgba(10,10,15,.6));}
-  .hero-content{position:relative;z-index:2;}
-  @keyframes kenburns{from{transform:scale(1);}to{transform:scale(1.12);}}
-  .wave-divider{position:absolute;bottom:-1px;left:0;width:100%;height:70px;z-index:3;}
-  .trust-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 18px;border-radius:100px;font-size:14px;font-weight:700;margin-bottom:22px;}
-  .trust-badge .stars{color:#fbbf24;letter-spacing:1px;}
-  .tb-light{background:rgba(255,255,255,.18);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;border:1px solid rgba(255,255,255,.3);}
-  .tb-dark{background:#f1f5f9;background:color-mix(in srgb, var(--primary) 12%, white);color:var(--primary);}
-  .mobile-cta-bar{display:none;}
-  @media(max-width:760px){
-    body{padding-bottom:76px;}
-    .mobile-cta-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:50;background:#fff;box-shadow:0 -6px 24px rgba(0,0,0,.1);padding:10px 14px;gap:10px;}
-    .mobile-cta-bar a{flex:1;text-align:center;padding:13px;border-radius:10px;font-weight:700;text-decoration:none;font-size:14px;}
-    .mobile-cta-bar a.primary{background:var(--primary);color:#fff;}
-    .mobile-cta-bar a.secondary{background:#f1f5f9;color:#111;}
-  }
-  .booking-frame{width:100%;height:680px;border:1px solid #e5e7eb;border-radius:16px;}
-  @media(max-width:760px){.booking-frame{height:600px;}}
-  .logo{display:flex;align-items:center;gap:10px;}
-  .logo-badge{width:38px;height:38px;border-radius:10px;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;}
-  .logo-img{height:38px;width:auto;max-width:140px;object-fit:contain;flex-shrink:0;}
+:root{--bg:#ffffff;--bg-alt:#f4f5f7;--surface:#ffffff;--ink:#12151b;--muted:#586070;--line:rgba(18,21,27,.09);--line-strong:rgba(18,21,27,.22);--nav-bg:rgba(255,255,255,.97);
+  --primary:#e6c8e6;--on-primary:#101319;--radius:14px;--img-r:26px;--font-display:'Bricolage Grotesque',system-ui,sans-serif;--font-body:'Instrument Sans',system-ui,sans-serif;--dw:700;--dt:-.03em;}
 
-  @media(max-width:760px){.about-wrap{grid-template-columns:1fr;}.hero h1{font-size:34px;}.hero.has-photo{min-height:520px;}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--primary);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:10px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+.wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--font-display);font-weight:var(--dw);letter-spacing:var(--dt);line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(2.5rem,6.2vw,5rem)}
+h1.m{font-size:clamp(2.4rem,5.6vw,4.4rem)}
+h1.l{font-size:clamp(2.1rem,4.6vw,3.7rem)}
+h2{font-size:clamp(1.9rem,3.8vw,3rem)}
+h3{font-size:1.28rem;line-height:1.22}
+p{text-wrap:pretty}
+
+.nav{position:sticky;top:0;z-index:30;background:var(--nav-bg);border-bottom:1px solid var(--line);transition:box-shadow .2s}
+.nav.scrolled{box-shadow:0 6px 24px -12px rgba(0,0,0,.35)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:flex;align-items:center;gap:12px;font-family:var(--font-display);font-weight:var(--dw);font-size:1.2rem;letter-spacing:var(--dt);text-decoration:none;margin-right:auto;min-width:0}
+.logo span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.logo-badge{flex:none;width:40px;height:40px;border-radius:calc(var(--radius)*.6);background:var(--primary);color:var(--on-primary);display:grid;place-items:center;font-size:.9rem;font-weight:700;font-family:var(--font-body)}
+.logo-img{height:40px;width:auto;max-width:150px;object-fit:contain}
+.links{display:flex;gap:28px;font-size:.95rem}
+.links a{text-decoration:none;color:var(--muted);transition:color .15s}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:.95em 1.7em;border-radius:var(--btn-r,var(--radius));background:var(--primary);color:var(--on-primary);font-family:var(--font-body);font-weight:600;font-size:1rem;line-height:1.2;text-decoration:none;border:2px solid var(--primary);transition:transform .15s,box-shadow .15s,background .15s,color .15s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.btn.ghost:hover{border-color:var(--ink)}
+.nav .btn{padding:.7em 1.3em;font-size:.92rem}
+
+.hero{padding-block:clamp(44px,7vw,104px)}
+.lede{font-size:clamp(1.05rem,1.5vw,1.22rem);color:var(--muted);max-width:34em;margin-top:1.3rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:2rem;align-items:center}
+.stars{color:#e8a317;letter-spacing:2px;white-space:nowrap}
+.stars i{font-style:normal;opacity:.28}
+.rate-line{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:.95rem;font-weight:600;margin-bottom:1.4rem}
+.chip{position:absolute;left:16px;bottom:16px;background:var(--surface);color:var(--ink);border-radius:999px;padding:.55em 1.1em;font-size:.88rem;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.2);display:flex;gap:10px;align-items:center;max-width:calc(100% - 32px)}
+.mono{width:100%;height:100%;display:grid;place-items:center;font-family:var(--font-display);font-weight:var(--dw);font-size:clamp(4rem,14vw,10rem);color:var(--on-primary);background:var(--primary);opacity:.96}
+
+.hero-split .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,80px);align-items:center}
+.hero-split.flip .copy{order:2}
+.frame{position:relative;border-radius:var(--img-r);overflow:hidden;aspect-ratio:4/5;background:var(--bg-alt)}
+.frame img{width:100%;height:100%;object-fit:cover}
+
+.hero-full{position:relative;color:#fff;min-height:min(88vh,800px);display:flex;align-items:flex-end;background:var(--primary);isolation:isolate;padding-block:0}
+.hero-full>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,10,.3) 0%,rgba(8,8,10,.82) 100%);z-index:-1}
+.hero-full .wrap{position:relative;z-index:1;padding-block:clamp(64px,9vw,128px)}
+.hero-full .lede{color:rgba(255,255,255,.88)}
+.hero-full .stars{color:#f5b942}
+.hero-full .btn{background:#fff;color:#101319;border-color:#fff}
+.hero-full .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.hero-full.center{align-items:center;text-align:center}
+.hero-full.center .lede{margin-inline:auto}
+.hero-full.center .cta-row,.hero-full.center .rate-line{justify-content:center}
+.hero-full.nophoto{color:var(--on-primary)}
+.hero-full.nophoto::after{display:none}
+.hero-full.nophoto .lede{color:inherit;opacity:.85}
+.hero-full.nophoto .btn{background:var(--on-primary);color:var(--primary);border-color:var(--on-primary)}
+.hero-full.nophoto .btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+
+.hero-type h1{font-size:clamp(3rem,10vw,8.5rem);line-height:.94;letter-spacing:var(--dt-big,var(--dt));max-width:14ch}
+.hero-type h1.m{font-size:clamp(2.6rem,7.4vw,6.2rem);max-width:18ch}
+.hero-type h1.l{font-size:clamp(2.2rem,5.4vw,4.6rem);max-width:22ch}
+.type-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 48px;margin-top:clamp(20px,3vw,40px)}
+.type-row .lede{margin-top:0;flex:1 1 320px}
+.type-row .cta-row{margin-top:0}
+.band{position:relative;margin-top:clamp(28px,4vw,56px);aspect-ratio:21/9;border-radius:var(--img-r);overflow:hidden;background:var(--bg-alt)}
+.band img{width:100%;height:100%;object-fit:cover}
+
+.strip{border-block:1px solid var(--line);background:var(--surface)}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:10px 44px;padding-block:18px;justify-content:space-between;font-size:.95rem;color:var(--muted)}
+.strip b{color:var(--ink);font-weight:600}
+.strip a{text-decoration:none}
+
+.sec{padding-block:clamp(64px,9vw,120px)}
+.alt{background:var(--bg-alt)}
+.sec-head{max-width:40rem;margin-bottom:clamp(32px,5vw,60px)}
+.sec-head p{color:var(--muted);margin-top:1rem}
+.sec-head .rate-line{margin:1rem 0 0}
+
+.about-grid{display:grid;gap:clamp(32px,6vw,96px);align-items:center}
+.about-grid.has-img{grid-template-columns:.9fr 1.1fr}
+.about-img{border-radius:var(--img-r);overflow:hidden;aspect-ratio:4/5;background:var(--bg-alt)}
+.about-img img{width:100%;height:100%;object-fit:cover}
+.about-copy{max-width:38rem}
+.about-copy h2{margin-bottom:1.2rem}
+.about-copy p{color:var(--muted);font-size:1.08rem}
+.about-copy p+p{margin-top:1rem}
+.about-grid:not(.has-img) .about-copy{max-width:46rem}
+
+.price{font-family:var(--font-display);font-weight:var(--dw);font-size:1.25rem;white-space:nowrap;color:var(--price,var(--ink))}
+.svc-rows{border-top:1px solid var(--line-strong)}
+.svc-row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.7fr) auto;gap:8px 32px;align-items:baseline;padding:28px 0;border-bottom:1px solid var(--line)}
+.svc-row p{color:var(--muted)}
+.svc-row .price{justify-self:end}
+.svc-menu{max-width:780px;margin-inline:auto}
+.svc-menu .item{padding:24px 0;border-bottom:1px solid var(--line)}
+.item-top{display:flex;align-items:baseline;gap:14px}
+.leader{flex:1;border-bottom:1px dotted var(--line-strong);transform:translateY(-5px);min-width:20px}
+.item p{color:var(--muted);margin-top:6px;max-width:34em}
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.tile{grid-column:span 2;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:10px;min-height:210px;transition:transform .2s,border-color .2s}
+.tile:hover{transform:translateY(-3px);border-color:var(--line-strong)}
+.tile p{color:var(--muted)}
+.tile .price{margin-top:auto;padding-top:14px}
+.tiles.bx .tile:nth-child(5n+1),.tiles.bx .tile:nth-child(5n+2),.tiles.b3 .tile{grid-column:span 3}
+.tiles.b1 .tile{grid-column:span 6}
+.svc-blocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.block{border-radius:var(--radius);padding:30px;display:flex;flex-direction:column;gap:10px;background:var(--surface)}
+.block p{opacity:.85}
+.block .price{margin-top:auto;padding-top:12px;color:inherit}
+
+.mosaic{display:grid;gap:var(--gap,12px);grid-auto-rows:clamp(160px,19vw,280px)}
+.mosaic figure{overflow:hidden;border-radius:var(--img-r);background:var(--bg-alt)}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.mosaic figure:hover img{transform:scale(1.04)}
+.mosaic.g1{grid-template-columns:1fr;grid-auto-rows:clamp(220px,34vw,460px)}
+.mosaic.g2{grid-template-columns:1fr 1fr}
+.mosaic.g3{grid-template-columns:2fr 1fr}.mosaic.g3 figure:first-child{grid-row:span 2}
+.mosaic.g4{grid-template-columns:2fr 1fr 1fr}.mosaic.g4 figure:first-child{grid-row:span 2}.mosaic.g4 figure:nth-child(4){grid-column:2/4}
+.mosaic.g5{grid-template-columns:repeat(4,1fr)}.mosaic.g5 figure:first-child{grid-column:span 2;grid-row:span 2}
+
+.quote-lg{max-width:46rem}
+.quote-lg p:first-child{font-family:var(--font-display);font-weight:var(--dw);letter-spacing:var(--dt);font-size:clamp(1.5rem,3vw,2.35rem);line-height:1.25}
+.quote-by{margin-top:1.2rem;color:var(--muted);font-size:.95rem}
+.quotes-sm{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;margin-top:clamp(36px,5vw,64px)}
+.q{border-top:1px solid var(--line-strong);padding-top:20px}
+.q p:first-child{color:var(--ink)}
+
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,96px);align-items:start}
+.details{list-style:none;display:grid;gap:22px;margin-top:2rem}
+.details small{display:block;color:var(--muted);font-size:.85rem;margin-bottom:2px}
+.details a{font-size:1.15rem;text-decoration:none;border-bottom:1px solid var(--line-strong)}
+.details a:hover{border-color:var(--ink)}
+.details .social{display:flex;gap:22px}
+.hours{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,3vw,40px)}
+.hours h3{margin-bottom:1.1rem}
+.hours dl{display:grid;grid-template-columns:auto 1fr;gap:12px 28px}
+.hours dt{color:var(--muted)}
+.hours dd{text-align:right;font-weight:600}
+
+.booking-frame{width:100%;height:680px;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.foot{border-top:1px solid var(--line);padding-block:36px;color:var(--muted);font-size:.9rem}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+.foot strong{color:var(--ink);font-family:var(--font-display);font-weight:var(--dw)}
+
+.open-now-badge{position:fixed;bottom:20px;left:20px;z-index:60;padding:8px 14px;border-radius:100px;font-size:12px;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.2);font-family:var(--font-body)}
+.open-now-badge.is-open{background:#15803d;color:#fff}
+.open-now-badge.is-closed{background:#4b5563;color:#fff}
+.mobile-cta-bar{display:none}
+
+@media(prefers-reduced-motion:no-preference){
+  [data-in]{animation:rise .75s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*90ms)}
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+@media(max-width:900px){
+  .hero-split .wrap,.about-grid.has-img,.contact{grid-template-columns:1fr}
+  .hero-split.flip .copy{order:0}
+  .frame,.about-img{aspect-ratio:4/3}
+  .tiles{grid-template-columns:1fr}.tiles .tile,.tiles.bx .tile:nth-child(n),.tiles.b3 .tile,.tiles.b1 .tile{grid-column:auto;min-height:0}
+  .band{aspect-ratio:16/10}
+}
+@media(max-width:760px){
+  body{padding-bottom:76px;font-size:16px}
+  .links,.nav .btn{display:none}
+  .svc-row{grid-template-columns:1fr auto}.svc-row p{grid-column:1/-1;order:3}
+  .mosaic.g3,.mosaic.g4,.mosaic.g5{grid-template-columns:1fr 1fr}
+  .mosaic.g3 figure:first-child,.mosaic.g4 figure:first-child,.mosaic.g5 figure:first-child{grid-column:1/-1;grid-row:auto}
+  .mosaic.g4 figure:nth-child(4){grid-column:auto}
+  .hero-full{min-height:78vh}
+  .booking-frame{height:600px}
+  .mobile-cta-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:50;background:var(--surface);border-top:1px solid var(--line);padding:10px 14px;gap:10px}
+  .mobile-cta-bar a{flex:1;text-align:center;padding:13px;border-radius:var(--btn-r,var(--radius));font-weight:700;text-decoration:none;font-size:15px}
+  .mobile-cta-bar a.primary{background:var(--primary);color:var(--on-primary)}
+  .mobile-cta-bar a.secondary{background:var(--bg-alt);color:var(--ink)}
+  .open-now-badge{bottom:88px}
+}
+
+.t-modern .price{color:var(--ink)}
 </style></head>
-<body>
-<header><div class="container nav">
-  <div class="logo"><div class="logo-badge">VN</div>Vivi’s Nail Spa</div>
-  <a class="cta" href="#contact">Book Your Appointment</a>
+<body class="t-modern">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="top"><div class="wrap">
+  <a class="logo" href="#top"><span class="logo-badge" aria-hidden="true">VN</span><span>Vivi’s Nail Spa</span></a>
+  <nav class="links" aria-label="Main"><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Visit</a></nav>
+  <a class="btn" href="#contact">Book Your Appointment</a>
 </div></header>
+<main id="main">
+<section class="hero hero-split"><div class="wrap">
+    <div class="copy"><h1 class="s" data-in style="--i:0">Your nails, our artistry.</h1><p class="lede" data-in style="--i:1">Experience the finest in nail care at Vivi&#39;s Nail Spa. We offer a relaxing atmosphere and expert services to make your nails look and feel their best.</p><div class="cta-row" data-in style="--i:2">
+    <a class="btn" href="#contact">Book Your Appointment</a>
+    <a class="btn ghost" href="tel:1951278088">Call 1-951-278-088</a>
+  </div></div>
+    <div class="frame" data-in style="--i:1"><img src="https://images.pexels.com/photos/13068371/pexels-photo-13068371.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" alt="Vivi’s Nail Spa" fetchpriority="high" decoding="async"></div>
+  </div></section>
 
-<div class="hero has-photo">
-  <div class="hero-bg" style="background-image:url('https://images.pexels.com/photos/13068371/pexels-photo-13068371.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940')"></div><div class="hero-overlay"></div>
-  <div class="container hero-content">
-    
-    <h1>Your nails, our artistry.</h1>
-    <p>Experience the finest in nail care at Vivi&#39;s Nail Spa. We offer a relaxing atmosphere and expert services to make your nails look and feel their best. From classic manicures to intricate designs, our skilled technicians are dedicated to your satisfaction.</p>
-    <a class="cta" href="#contact">Book Your Appointment</a>
-  </div>
-  <svg class="wave-divider" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C360,90 1080,-10 1440,40 L1440,80 L0,80 Z" fill="#ffffff"></path></svg>
-</div>
+<section class="sec" id="about"><div class="wrap about-grid has-img">
+    <figure class="about-img"><img src="https://images.pexels.com/photos/3735624/pexels-photo-3735624.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" alt="Vivi’s Nail Spa" loading="lazy" decoding="async"></figure>
+    <div class="about-copy"><h2>About Vivi’s Nail Spa</h2><p>Experience the finest in nail care at Vivi&#39;s Nail Spa. We offer a relaxing atmosphere and expert services to make your nails look and feel their best. From classic manicures to intricate designs, our skilled technicians are dedicated to your satisfaction.</p></div>
+  </div></section>
+<section class="sec alt" id="services"><div class="wrap">
+    <div class="sec-head"><h2>Services</h2></div><div class="svc-rows">
+      <article class="svc-row"><h3>Classic Manicure</h3><p>A traditional manicure including nail shaping, cuticle care, and polish application.</p><span class="price">$25</span></article>
+      <article class="svc-row"><h3>Gel Manicure</h3><p>Long-lasting gel polish for a chip-free, high-gloss finish.</p><span class="price">$40</span></article>
+      <article class="svc-row"><h3>Acrylic Full Set</h3><p>Full set of acrylic nails for added length and strength.</p><span class="price">$60</span></article>
+      <article class="svc-row"><h3>Nail Art Design</h3><p>Custom intricate designs for a unique look.</p><span class="price">Varies</span></article></div></div></section>
 
-<section id="about" class="reveal"><div class="container about-wrap">
-  <div class="imgbox" style="background-image:url('https://images.pexels.com/photos/13068371/pexels-photo-13068371.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940')"></div>
-  <div><h2 style="text-align:left">About Vivi’s Nail Spa</h2><p style="color:#475569">Experience the finest in nail care at Vivi&#39;s Nail Spa. We offer a relaxing atmosphere and expert services to make your nails look and feel their best. From classic manicures to intricate designs, our skilled technicians are dedicated to your satisfaction.</p></div>
-</div></section>
+<section class="sec" id="gallery"><div class="wrap">
+    <div class="sec-head"><h2>Inside Vivi’s Nail Spa</h2></div>
+    <div class="mosaic g2"><figure><img src="https://images.pexels.com/photos/7755238/pexels-photo-7755238.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" alt="Vivi’s Nail Spa" loading="lazy" decoding="async"></figure><figure><img src="https://images.pexels.com/photos/3997356/pexels-photo-3997356.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" alt="Vivi’s Nail Spa" loading="lazy" decoding="async"></figure></div>
+  </div></section>
 
-<section id="services" class="reveal"><div class="container">
-  <h2>Our Services</h2><p class="sub">Here's how we can help you</p>
-  <div class="grid">
-    <div class="card">
-      <h3>Classic Manicure</h3>
-      <p>A traditional manicure including nail shaping, cuticle care, and polish application.</p>
-      <span class="price">$25</span>
+<section class="sec" id="contact"><div class="wrap contact">
+    <div>
+      <h2>Come by</h2>
+      <ul class="details">
+        <li><small>Address</small><a href="https://www.google.com/maps/search/?api=1&query=2025%20River%20Road" target="_blank" rel="noopener">2025 River Road</a></li>
+        <li><small>Phone</small><a href="tel:1951278088">1-951-278-088</a></li>
+        <li><small>Email</small><a href="mailto:info@vivisnailspa.com">info@vivisnailspa.com</a></li>
+        <li class="social"><a href="vivisnailspa" target="_blank" rel="noopener">Instagram</a><a href="vivisnailspa" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+      <div class="cta-row"><a class="btn" href="tel:1951278088">Book Your Appointment</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=2025%20River%20Road" target="_blank" rel="noopener">Get directions</a></div>
     </div>
-    <div class="card">
-      <h3>Gel Manicure</h3>
-      <p>Long-lasting gel polish for a chip-free, high-gloss finish.</p>
-      <span class="price">$40</span>
-    </div>
-    <div class="card">
-      <h3>Acrylic Full Set</h3>
-      <p>Full set of acrylic nails for added length and strength.</p>
-      <span class="price">$60</span>
-    </div>
-    <div class="card">
-      <h3>Nail Art Design</h3>
-      <p>Custom intricate designs for a unique look.</p>
-      <span class="price">Varies</span>
-    </div></div>
-</div></section>
-
-
-
-
-<section class="reveal"><div class="container">
-  <h2>Take a Look Inside</h2>
-  <p class="sub">A glimpse of the real place</p>
-  <div class="gallery-grid">
-    <div class="gallery-item"><img src="https://images.pexels.com/photos/3735624/pexels-photo-3735624.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Vivi’s Nail Spa" loading="lazy"></div><div class="gallery-item"><img src="https://images.pexels.com/photos/7755238/pexels-photo-7755238.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Vivi’s Nail Spa" loading="lazy"></div><div class="gallery-item"><img src="https://images.pexels.com/photos/3997356/pexels-photo-3997356.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Vivi’s Nail Spa" loading="lazy"></div>
-  </div>
-</div></section>
-
-
-
-<section id="contact" class="reveal"><div class="container">
-  <h2>Get In Touch</h2>
-  <p class="sub">2025 River Road</p>
-  <div class="grid" style="max-width:700px;margin:0 auto;text-align:center;">
-    <div class="card"><h3>Phone</h3><p>1-951-278-088</p></div>
-    <div class="card"><h3>Email</h3><p>info@vivisnailspa.com</p></div>
-    <div class="card"><h3>Hours</h3><p>Mon-Sat: 10am - 7pm<br>Sun: 11am - 5pm</p></div>
-  </div>
-</div></section>
-
-<footer><div class="container">
-  <div class="logo" style="justify-content:center">Vivi’s Nail Spa</div>
-  <div class="contact">1-951-278-088 &nbsp;&middot;&nbsp; info@vivisnailspa.com &nbsp;&middot;&nbsp; 2025 River Road</div>
-  <div class="contact"><a href="vivisnailspa" target="_blank" rel="noopener">Instagram</a><a href="vivisnailspa" target="_blank" rel="noopener">Facebook</a></div>
-  <p style="margin-top:20px;font-size:13px;color:#64748b;">&copy; 2026 Vivi’s Nail Spa. Built with SiteFlow.</p>
-</div></footer>
+    <div class="hours"><h3>Opening hours</h3><dl><dt>Mon-Sat</dt><dd>10am - 7pm</dd><dt>Sun</dt><dd>11am - 5pm</dd></dl></div>
+  </div></section>
+</main>
+<footer class="foot"><div class="wrap"><strong>Vivi’s Nail Spa</strong><span>&copy; 2026 Vivi’s Nail Spa</span><span>Website by SiteFlow</span></div></footer>
 <div class="mobile-cta-bar">
-    <a href="tel:1951278088" class="secondary">Call Now</a>
+    <a href="tel:1951278088" class="secondary">Call</a>
     <a href="#contact" class="primary">Book Your Appointment</a>
   </div>
 <script>
-document.addEventListener('DOMContentLoaded',function(){
-  var els=document.querySelectorAll('.reveal');
-  if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('visible');});}
-  else{
-    var obs=new IntersectionObserver(function(entries){
-      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}});
-    },{threshold:.12});
-    els.forEach(function(el){obs.observe(el);});
-  }
-  var header=document.querySelector('header');
-  if(header){
-    window.addEventListener('scroll',function(){
-      if(window.scrollY>40){header.classList.add('scrolled');}else{header.classList.remove('scrolled');}
-    });
-  }
-});
+(function(){var n=document.querySelector('.nav'),t=false;if(!n)return;
+addEventListener('scroll',function(){if(t)return;t=true;requestAnimationFrame(function(){n.classList.toggle('scrolled',scrollY>8);t=false;});},{passive:true});})();
 </script>
 <script>
 (function(){
